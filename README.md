@@ -1,31 +1,88 @@
-<a href="https://github.com/zrdep">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1000&color=A3A3A3&vCenter=true&width=500&lines=%24+whoami;%3E+%5BPedro+Randolfo%5D+%E2%80%94+dev+back-end" alt="typing" />
-</a>
+<div align="center">
 
-<p>
-  <img src="pedro.gif" alt="Pedro" height="99" />
-  <img src="luiza.gif" alt="Luiza" height="99" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0e11,100:3fb950&height=190&section=header&text=Pedro%20Randolfo&fontSize=50&fontColor=e6edf3&animation=fadeIn&fontAlignY=36&desc=Full-Stack&descAlignY=58&descSize=18" width="100%" alt="Pedro Randolfo" />
+
+</div>
+
+---
+
+```ts
+const pedro = {
+  papel: "Desenvolvedor Full-Stack",
+  formacao: "Bolsista Web Academy — UFAC · Motorola · Flextronics da Amazônia · Fundape",
+  front: ["React", "Angular", "Three.js"],
+  back: ["Node.js", "Express", "Spring"],
+  dados: ["PostgreSQL", "SQLite"],
+  infra: ["Docker", "GitHub Actions", "Linux"],
+};
+```
+
+---
+
+## ▸ projetos
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [Chegou](https://github.com/zrdep/chegou)
+
+<a href="https://www.npmjs.com/package/chegou"><img src="https://img.shields.io/npm/v/chegou?style=flat-square&labelColor=0b0e11&color=3fb950&label=npm" alt="npm" /></a>
+<img src="https://img.shields.io/github/stars/zrdep/chegou?style=flat-square&labelColor=0b0e11&color=3fb950" alt="stars" />
+
+Arquivos entre celular e PC pela rede local ou por túnel — escaneia o QR code e pronto.
 
 ```bash
-~ $ whoami
-  Pedro Randolfo — desenvolvedor back-end em formação
-
-~ $ cat sobre.txt
-  ▸ Java, JavaScript e bancos de dados
-  ▸ estudando Spring Boot e APIs REST
-
-~ $ ls stack/
-  java   spring   javascript   typescript   node   python   angular   mysql   git
-
-~ $ ls projetos/
-  chegou/                 transforma seu PC num destino de arquivos
-  alien/                  RPG de exploração espacial e economia no Discord
-  alienzinhos/            avatares de alien em pixel art gerados a partir de qualquer texto
-  produto-clud-mysql/     gerenciamento de dados de alunos em Java + MySQL (projeto de estudo)
-
-~ $ cat contato.txt
-  ▸ email     pedrorandolfo.contato@gmail.com
-
-~ $ _
+npx chegou
 ```
+
+</td>
+<td width="50%" valign="top">
+
+### Levino
+
+![Web Academy](https://img.shields.io/badge/Web%20Academy-startup-0b0e11?style=flat-square&labelColor=3fb950)
+
+Plataforma web de **prevenção de lesões em atletas de futebol**, desenvolvida em equipe para uma startup durante o Web Academy.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### PreuLulu
+
+![multiplayer](https://img.shields.io/badge/multiplayer-tempo%20real-0b0e11?style=flat-square&labelColor=3fb950)
+
+**Mesa 3D multiplayer** no navegador para jogos colaborativos em tempo real.
+
+</td>
+<td width="50%" valign="top">
+
+### Alien
+
+![discord](https://img.shields.io/badge/Discord-bot-0b0e11?style=flat-square&labelColor=3fb950)
+
+**RPG de exploração espacial e economia** jogado inteiro por comandos `/` no Discord.
+
+</td>
+</tr>
+</table>
+
+---
+
+## ▸ formação & experiência
+
+> **Bolsista — Web Academy**  
+> *UFAC · Motorola · Flextronics da Amazônia · Fundape*
+>
+> `7 meses` de formação intensiva full-stack → `3 meses` construindo a plataforma **Levino** para uma startup.
+
+---
+
+## ▸ stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,java,spring,angular,react,threejs,express,postgres,sqlite,docker,git,githubactions,linux&perline=8" alt="Stack" />
+</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3fb950,100:0b0e11&height=110&section=footer" width="100%" alt="" />
