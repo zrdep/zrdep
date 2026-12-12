@@ -1,88 +1,74 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0e11,100:3fb950&height=190&section=header&text=Pedro%20Randolfo&fontSize=50&fontColor=e6edf3&animation=fadeIn&fontAlignY=36&desc=Full-Stack&descAlignY=58&descSize=18" width="100%" alt="Pedro Randolfo" />
+# Pedro Randolfo
+
+**Desenvolvedor Full-Stack**
 
 </div>
 
 ---
 
-```ts
-const pedro = {
-  papel: "Desenvolvedor Full-Stack",
-  formacao: "Bolsista Web Academy — UFAC · Motorola · Flextronics da Amazônia · Fundape",
-  front: ["React", "Angular", "Three.js"],
-  back: ["Node.js", "Express", "Spring"],
-  dados: ["PostgreSQL", "SQLite"],
-  infra: ["Docker", "GitHub Actions", "Linux"],
-};
-```
+### ◆ Projetos
+
+◇ **Chegou**: arquivos entre celular e PC pela rede local ou por túnel, via QR code. `npx chegou`
+
+◇ **Levino**: plataforma web de prevenção de lesões em atletas de futebol, feita em equipe para uma startup.
+
+◇ **PreuLulu**: mesa 3D multiplayer no navegador, em tempo real.
+
+◇ **Alien**: RPG de exploração espacial e economia no Discord.
 
 ---
 
-## ▸ projetos
+### ◆ Formação
 
-<table>
-<tr>
-<td width="50%" valign="top">
+**Bolsista no Web Academy**
+<br>
+<sub>UFAC · Motorola · Flextronics da Amazônia · Fundape</sub>
 
-### [Chegou](https://github.com/zrdep/chegou)
-
-<a href="https://www.npmjs.com/package/chegou"><img src="https://img.shields.io/npm/v/chegou?style=flat-square&labelColor=0b0e11&color=3fb950&label=npm" alt="npm" /></a>
-<img src="https://img.shields.io/github/stars/zrdep/chegou?style=flat-square&labelColor=0b0e11&color=3fb950" alt="stars" />
-
-Arquivos entre celular e PC pela rede local ou por túnel — escaneia o QR code e pronto.
-
-```bash
-npx chegou
-```
-
-</td>
-<td width="50%" valign="top">
-
-### Levino
-
-![Web Academy](https://img.shields.io/badge/Web%20Academy-startup-0b0e11?style=flat-square&labelColor=3fb950)
-
-Plataforma web de **prevenção de lesões em atletas de futebol**, desenvolvida em equipe para uma startup durante o Web Academy.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### PreuLulu
-
-![multiplayer](https://img.shields.io/badge/multiplayer-tempo%20real-0b0e11?style=flat-square&labelColor=3fb950)
-
-**Mesa 3D multiplayer** no navegador para jogos colaborativos em tempo real.
-
-</td>
-<td width="50%" valign="top">
-
-### Alien
-
-![discord](https://img.shields.io/badge/Discord-bot-0b0e11?style=flat-square&labelColor=3fb950)
-
-**RPG de exploração espacial e economia** jogado inteiro por comandos `/` no Discord.
-
-</td>
-</tr>
-</table>
+`7 meses` de formação full-stack → `3 meses` construindo o **Levino**
 
 ---
 
-## ▸ formação & experiência
+### ◆ Stack
 
-> **Bolsista — Web Academy**  
-> *UFAC · Motorola · Flextronics da Amazônia · Fundape*
->
-> `7 meses` de formação intensiva full-stack → `3 meses` construindo a plataforma **Levino** para uma startup.
+**◇ Linguagens**
 
----
-
-## ▸ stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,java,spring,angular,react,threejs,express,postgres,sqlite,docker,git,githubactions,linux&perline=8" alt="Stack" />
+<p>
+  <img src="https://cdn.simpleicons.org/typescript/3fb950" height="32" alt="TypeScript" title="TypeScript" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/javascript/3fb950" height="32" alt="JavaScript" title="JavaScript" />&nbsp;&nbsp;
+  <img src="java.svg" height="32" alt="Java" title="Java" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/python/3fb950" height="32" alt="Python" title="Python" />
 </p>
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3fb950,100:0b0e11&height=110&section=footer" width="100%" alt="" />
+
+**◇ Front-end**
+
+<p>
+  <img src="https://cdn.simpleicons.org/react/3fb950" height="32" alt="React" title="React" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/angular/3fb950" height="32" alt="Angular" title="Angular" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/threedotjs/3fb950" height="32" alt="Three.js" title="Three.js" />
+</p>
+
+**◇ Back-end**
+
+<p>
+  <img src="https://cdn.simpleicons.org/nodedotjs/3fb950" height="32" alt="Node.js" title="Node.js" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/express/3fb950" height="32" alt="Express" title="Express" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/spring/3fb950" height="32" alt="Spring" title="Spring" />
+</p>
+
+**◇ Banco de dados**
+
+<p>
+  <img src="https://cdn.simpleicons.org/postgresql/3fb950" height="32" alt="PostgreSQL" title="PostgreSQL" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/sqlite/3fb950" height="32" alt="SQLite" title="SQLite" />
+</p>
+
+**◇ Ferramentas**
+
+<p>
+  <img src="https://cdn.simpleicons.org/docker/3fb950" height="32" alt="Docker" title="Docker" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/git/3fb950" height="32" alt="Git" title="Git" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/githubactions/3fb950" height="32" alt="GitHub Actions" title="GitHub Actions" />&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/linux/3fb950" height="32" alt="Linux" title="Linux" />
+</p>
